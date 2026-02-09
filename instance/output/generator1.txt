@@ -1,0 +1,27 @@
+Info of the planning DepartmentABC
+All Persons:
+Bob
+Alice
+Carol
+Dave
+Alice
+Bob
+Fred
+All actions of tasks:
+======
+Pay 5000 Euro 2  &
+Report Strategy 5  &
+Meeting about "Training" 7 with duration: 3 d &
+Report Overview 2 with duration: 9 w &
+Meeting about "Demo" 4 with duration: 90 m &
+Pay 3500 Euro 3  &
+Lunch at location Canteen 8 with duration: 1 h
+=====
+Other way of listing all tasks:
+Pay 5000 Euro 2 ,
+Report Strategy 5 ,
+Meeting about "Training" 7 ,
+Report Overview 2 ,
+Meeting about "Demo" 4 ,
+Pay 3500 Euro 3 ,
+Lunch at location Canteen 8

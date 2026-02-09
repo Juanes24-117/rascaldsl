@@ -1,0 +1,25 @@
+Info of the planning DepartmentABC
+All Persons:
+        Alice
+        Bob
+        Carol
+        Dave
+        Fred
+All actions of tasks:
+======
+        Paper for journal Strategy 5 &
+        Pay 50000000 Euro 2 &
+        Lunch at location Canteen 8 with duration: 1 h &
+        Meeting with topic Demo 4 with duration: 120 m &
+        Meeting with topic Training 7 with duration: 3 d &
+        Paper for journal Overview 2 with duration: 9 w &
+        Pay 3500 Euro 3
+=====
+Other way of listing all tasks:
+        Paper for journal Strategy 5 ,
+        Pay 50000000 Euro 2 ,
+        Lunch at location Canteen 8 ,
+        Meeting with topic Demo 4 ,
+        Meeting with topic Training 7 ,
+        Paper for journal Overview 2 ,
+        Pay 3500 Euro 3
